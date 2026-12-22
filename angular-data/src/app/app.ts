@@ -11,4 +11,7 @@ import { HelloWorld } from './hello-world/hello-world';
 })
 export class App {
   protected readonly title = signal('angular-data');
+  constructor() {
+  console.log('creato App');
+}
 }
